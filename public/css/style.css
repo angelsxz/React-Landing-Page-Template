@@ -84,11 +84,12 @@ hr {
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
 }
 #menu a.navbar-brand {
-  font-family: "Raleway", sans-serif;
+  font-family: "Sacramento", "Raleway", sans-serif;
   font-size: 24px;
   font-weight: 700;
-  color: #333;
-  text-transform: uppercase;
+  color: #5e7e6c;
+  text-shadow: 0.6px 0.6px #A3DC9D;
+  /* text-transform: uppercase; */
 }
 #menu.navbar-default .navbar-nav > li > a {
   font-family: "Lato", sans-serif;
@@ -144,7 +145,7 @@ hr {
   background-color: #608dfd;
 }
 .section-title {
-  margin-bottom: 70px;
+  margin-top: 15%;
 }
 .section-title h2 {
   position: relative;
@@ -302,8 +303,7 @@ header .intro-text {
 }
 #about img {
   /*responsive media-queries*/
-  width: 80vw;
-  width: 520px;
+  width: 100vw;
   margin-top: 10px;
   background: #fff;
   border-right: 0;
@@ -466,7 +466,7 @@ header .intro-text {
 /* Contact Section */
 #contact {
   padding: 100px 0 60px;
-  background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+  background: linear-gradient(to right, #5c7e6cff 0%, #93DC6D 80%);
   color: rgba(255, 255, 255, 0.75);
 }
 #contact .section-title {

@@ -26,10 +26,13 @@ const App = () => {
 
   console.log(landingPageData)
   const bolsosItem = landingPageData.Gallery.items.find(item => item.link === "bolsos").elements;
-  const mordedoresItem = landingPageData.Gallery.items.find(item => item.link === "mordedores").elements;
+  const mordedoresItem = landingPageData.Gallery.items.find(item => item.link === "monederos").elements;
   const panuelosItem = landingPageData.Gallery.items.find(item => item.link === "panuelos").elements;
-  const estuchesItem = landingPageData.Gallery.items.find(item => item.link === "estuches").elements;
-  const bolsasAseoItem = landingPageData.Gallery.items.find(item => item.link === "bolsas_aseo").elements;
+  // const estuchesItem = landingPageData.Gallery.items.find(item => item.link === "estuches").elements;
+  // const bolsasAseoItem = landingPageData.Gallery.items.find(item => item.link === "bolsas_aseo").elements;
+  // const paraBebesItem = landingPageData.Gallery.items.find(item => item.link === "bolsas_aseo").elements;
+  // const paraMascotasItem = landingPageData.Gallery.items.find(item => item.link === "bolsas_aseo").elements;
+  // const cajonSastreItem = landingPageData.Gallery.items.find(item => item.link === "bolsas_aseo").elements;
 
 
   return (
@@ -41,10 +44,8 @@ const App = () => {
           <Route path="/home" element={<Home />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/gallery/bolsos" element={<Items data={bolsosItem} />} />
-          <Route path="/gallery/mordedores" element={<Items data={mordedoresItem} />} />
+          <Route path="/gallery/monederos" element={<Items data={mordedoresItem} />} />
           <Route path="/gallery/pañuelos" element={<Items data={panuelosItem} />} />
-          <Route path="/gallery/estuches" element={<Items data={estuchesItem} />} />
-          <Route path="/gallery/bolsas_aseo" element={<Items data={bolsasAseoItem} />} />
         </Routes>
       </div>
     </div>

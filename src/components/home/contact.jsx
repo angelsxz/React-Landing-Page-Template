@@ -39,9 +39,17 @@ export const Contact = (props) => {
             <div className="row">
               <div className="section-title">
                 <h2>Estamos en contacto</h2>
+                /*
+                  TODO :
+                  # Icono blanco instagram en mismo tamaño que iconos inferiores
+
+
+                 */
                 <p>
-                  Puedes seguirnos en redes sociales <br />
-                  para estar al tanto de todas nuestras novedades.
+                  Síguenos en Instagram                     
+                  <a href={props.data ? props.data.instagram : "/"}>
+                      <i className="fa fa-instagram"></i>
+                    </a>
                 </p>
               </div>
               {/* <form name="sentMessage" validate onSubmit={handleSubmit}>
@@ -121,6 +129,11 @@ export const Contact = (props) => {
               </p>
             </div>
           </div> */}
+          /*
+          TODO: 
+          # Eliminar facebook y twitter
+          # Añadir formulario (con email)          
+           */
           <div className="col-md-12">
             <div className="row">
               <div className="social">

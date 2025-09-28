@@ -1,7 +1,6 @@
 @media screen and (max-width: 399px) {
   #about img {
     width: 100vw;
-    height: 75vw;
     border-radius: 50%;
   }
   #about p {

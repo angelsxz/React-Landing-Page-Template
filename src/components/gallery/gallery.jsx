@@ -14,8 +14,10 @@ export const GalleryComponent = (props) => {
         <div className="section-title">
           <h2>{props.data.title}</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit duis sed
-            dapibus leonec.
+            En esta galería podrás encontrar todas mis creaciones, te invito
+            a estar al tanto de todas las novedades.
+            <br />
+            ¡Espero que te inspiren para elaborar las tuyas propias!
           </p>
         </div>
         <div className="row">

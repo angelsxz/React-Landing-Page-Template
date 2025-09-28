@@ -15,6 +15,7 @@ export const Items = (data) => {
     setLandingPageData(JsonData);
   }, []);
   console.log(data)
+  // TODO: Arreglar menú navbar superior
   return (
     <div>
       {<ItemComponent data={data} />}

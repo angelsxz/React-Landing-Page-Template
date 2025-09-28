@@ -11,3 +11,14 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+@font-face {
+  font-family: "Sacramento";
+  src: local("Sacramento"),
+   url("./fonts/Sacramento/Sacramento-Regular.ttf") format("truetype");
+  font-weight: bold;
+  }
+
+.font-sacramento {
+  font-family: "Sacramento";
+}

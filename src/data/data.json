@@ -1,7 +1,7 @@
 {
   "Header": {
-    "title": "Bienvenid@ Hilo.Doble",
-    "paragraph": "Tu espacio de costura creativa y diseños"
+    "title": "Bienvenida a Hilo Doble",
+    "paragraph": "Tu espacio de costura creativa y diseños. Insertar inicio de la aplicación: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
   },
   "About": {
     "paragraph": "Este párrafo tiene que rellenarlo la propietaria del sitio web, porque es algo personal que le permitirá darse a conocer en el mundo. Por lo tanto, es responsabilidad de la susodicha propietaria el completar todo lore ipsum que se encuentre en la aplicación. Este párrafo tiene que rellenarlo la propietaria del sitio web, porque es algo personal que le permitirá darse a conocer en el mundo. Por lo tanto, es responsabilidad de la susodicha propietaria el completar todo lore ipsum que se encuentre en la aplicación. Este párrafo tiene que rellenarlo la propietaria del sitio web, porque es algo personal que le permitirá darse a conocer en el mundo. Por lo tanto, es responsabilidad de la susodicha propietaria el completar todo lore ipsum que se encuentre en la aplicación. ;)",
@@ -28,7 +28,7 @@
         "link": "bolsos"
       },
       {
-        "title": "Mordedores",
+        "title": "Monederos",
         "largeImage": "img/portfolio/02-large.jpg",
         "smallImage": "img/portfolio/02-small.jpg",
         "link": "mordedores"
@@ -40,52 +40,34 @@
         "link": "panuelos"
       },
       {
-        "title": "Estuches",
+        "title": "Para bebés",
         "largeImage": "img/portfolio/04-large.jpg",
         "smallImage": "img/portfolio/04-small.jpg",
-        "link": "estuches"
+        "link": "para_bebes"
       },
       {
-        "title": "Bolsas de aseo",
-        "largeImage": "img/portfolio/05-large.jpg",
-        "smallImage": "img/portfolio/05-small.jpg",
-        "link": "bolsas_aseo"
-      },
-      {
-        "title": "Portadocumentos para bebés",
+        "title": "Para mascotas",
         "largeImage": "img/portfolio/06-large.jpg",
         "smallImage": "img/portfolio/06-small.jpg",
-        "link": "portadoc_bebe"
+        "link": "para_mascotas"
       },
       {
-        "title": "Saquets",
+        "title": "Cajón de sastre",
         "largeImage": "img/portfolio/07-large.jpg",
         "smallImage": "img/portfolio/07-small.jpg",
-        "link": "squets"
-      },
-      {
-        "title": "Landyards",
-        "largeImage": "img/portfolio/08-large.jpg",
-        "smallImage": "img/portfolio/08-small.jpg",
-        "link": "landyards"
-      },
-      {
-        "title": "Riñoneras",
-        "largeImage": "img/portfolio/09-large.jpg",
-        "smallImage": "img/portfolio/09-small.jpg",
-        "link": "rinoneras"
+        "link": "cajon_sastre"
       }
     ],
     "items": [
       {
-        "title": "Bolsos",
+        "title": "Bolsos (ciudades)",
         "largeImage": "img/portfolio/01-large.jpg",
         "smallImage": "img/portfolio/01-small.jpg",
         "link": "bolsos",
         "elements" : [
           {
-              "title": "Bolso 1",
-              "description": "Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.",
+              "title": "Bolso València",
+              "description": "Maletín multiespacio para transportar un ordenador o tablet junto a tu agenda. Ideal para la oficina.",
               "images" : [
                   {
                       "source" : "img/bolsos/bolso_01_01.jpg"
@@ -120,10 +102,10 @@
         ]
       },
       {
-        "title": "Mordedores",
+        "title": "Monederos (fiestas)",
         "largeImage": "img/portfolio/02-large.jpg",
         "smallImage": "img/portfolio/02-small.jpg",
-        "link": "mordedores",
+        "link": "monederos",
         "elements" : [
           {
               "title": "Bolso 1",
@@ -164,7 +146,7 @@
         ]
       },
       {
-        "title": "Pañuelos",
+        "title": "Pañuelos - Complementos (mujeres)",
         "largeImage": "img/portfolio/03-large.jpg",
         "smallImage": "img/portfolio/03-small.jpg",
         "link": "panuelos",
@@ -208,7 +190,7 @@
         ]
       },
       {
-        "title": "Estuches",
+        "title": "Estuches - Oficina y colegio ()",
         "largeImage": "img/portfolio/04-large.jpg",
         "smallImage": "img/portfolio/04-small.jpg",
         "link": "estuches",
@@ -252,7 +234,7 @@
         ]
       },
       {
-        "title": "Bolsas de aseo",
+        "title": "Neceseres (naturaleza rollo brisa, costa, etc)",
         "largeImage": "img/portfolio/05-large.jpg",
         "smallImage": "img/portfolio/05-small.jpg",
         "link": "bolsas_aseo",
@@ -296,13 +278,13 @@
         ]
       },
       {
-        "title": "Portadocumentos para bebés",
+        "title": "Para mascotas (mascotas)",
         "largeImage": "img/portfolio/06-large.jpg",
         "smallImage": "img/portfolio/06-small.jpg",
-        "link": "portadoc_bebe",
+        "link": "para_mascotas",
         "elements" : [
           {
-              "title": "Bolso 1",
+              "title": "Para mascotas 1",
               "description": "Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.",
               "images" : [
                   {
@@ -340,101 +322,13 @@
         ]
       },
       {
-        "title": "Saquets",
-        "largeImage": "img/portfolio/07-large.jpg",
-        "smallImage": "img/portfolio/07-small.jpg",
-        "link": "squets",
+        "title": "Para bebés",
+        "largeImage": "img/portfolio/06-large.jpg",
+        "smallImage": "img/portfolio/06-small.jpg",
+        "link": "para_bebes",
         "elements" : [
           {
-              "title": "Bolso 1",
-              "description": "Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.",
-              "images" : [
-                  {
-                      "source" : "img/bolsos/bolso_01_01.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_01_02.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_01_03.jpg"
-                  }
-              ],
-              "largeImage": "img/bolsos/bolso_01.jpg",
-              "smallImage": "img/bolsos/bolso_01.jpg",
-              "link" : "https://www.instagram.com/p/CrGdQqFNWT0/?img_index=1"
-          },
-          {
-              "title": "Bolso 2",
-              "description": "Descripción Bolso 2",
-              "images" : [
-                  {
-                      "source" : "img/bolsos/bolso_02_01.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_02_02.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_02_03.jpg"
-                  }
-              ],
-              "largeImage": "img/bolsos/bolso_02.jpg",
-              "smallImage": "img/bolsos/bolso_02.jpg",
-              "link" : "https://www.instagram.com/p/CrGdQqFNWT0/?img_index=2"
-          }
-        ]
-      },
-      {
-        "title": "Landyards",
-        "largeImage": "img/portfolio/08-large.jpg",
-        "smallImage": "img/portfolio/08-small.jpg",
-        "link": "landyards",
-        "elements" : [
-          {
-              "title": "Bolso 1",
-              "description": "Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.",
-              "images" : [
-                  {
-                      "source" : "img/bolsos/bolso_01_01.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_01_02.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_01_03.jpg"
-                  }
-              ],
-              "largeImage": "img/bolsos/bolso_01.jpg",
-              "smallImage": "img/bolsos/bolso_01.jpg",
-              "link" : "https://www.instagram.com/p/CrGdQqFNWT0/?img_index=1"
-          },
-          {
-              "title": "Bolso 2",
-              "description": "Descripción Bolso 2",
-              "images" : [
-                  {
-                      "source" : "img/bolsos/bolso_02_01.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_02_02.jpg"
-                  },
-                  {
-                      "source" : "img/bolsos/bolso_02_03.jpg"
-                  }
-              ],
-              "largeImage": "img/bolsos/bolso_02.jpg",
-              "smallImage": "img/bolsos/bolso_02.jpg",
-              "link" : "https://www.instagram.com/p/CrGdQqFNWT0/?img_index=2"
-          }
-        ]
-      },
-      {
-        "title": "Riñoneras",
-        "largeImage": "img/portfolio/09-large.jpg",
-        "smallImage": "img/portfolio/09-small.jpg",
-        "link": "rinoneras",
-        "elements" : [
-          {
-              "title": "Bolso 1",
+              "title": "Para bebés 1",
               "description": "Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1 Descripción del Bolso 1.",
               "images" : [
                   {
@@ -570,7 +464,7 @@
   "Features": [
     {
       "icon": "fa fa-birthday-cake",
-      "title": "Bienvenid@",
+      "title": "Bienvenida",
       "text": "Ya hemos dado nuestras primeras puntadas a esta web dedicada al arte de la costura."
     },
     {

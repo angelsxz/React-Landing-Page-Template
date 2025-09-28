@@ -32,3 +32,12 @@ You can also change styles by modifying the ```public/css``` files.
 <a href="https://www.free-css.com/assets/files/free-css-templates/preview/page234/interact/">Free-CSS.com </a>
 
 ##### Issaaf kattan
+
+## Categorías de Hilo.Doble
+##### Accesorios : Bandanas de cabello, coleteros, llaveros, etc.
+##### Bolsos : Bolsos, riñoneras, maletines, bandoleras, sacos, etc.
+##### Estudio y trabajo : Fundas de libros, baby de maestras, organizadores de taquilla, portalápices de agenda, etc.
+##### Higiene : Neceseres íntimos, bolsas de aseo, bolsa de líquidos de avión, etc.
+##### Mascotas : Collares de perro, bolsitas de premios, etc.
+##### Monederos y carteras : Monederos, carteras, tabaqueras, etc.
+##### HiloBaby : Mordedores, chupeteros, lunch bag, baberos, portadocumentos, etc.

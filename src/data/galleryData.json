@@ -3,55 +3,55 @@
         "title": "Galería",
         "items" : [
             {
-              "title": "Bolsos",
+              "title": "Bolsos (ciudades)",
               "largeImage": "img/portfolio/01-large.jpg",
               "smallImage": "img/portfolio/01-small.jpg",
               "link": "/bolsos"
             },
             {
-              "title": "Mordedores",
+              "title": "Mordedores -- Enviado a Para bebés",
               "largeImage": "img/portfolio/02-large.jpg",
               "smallImage": "img/portfolio/02-small.jpg",
               "link": "/mordedores"
             },
             {
-              "title": "Pañuelos",
+              "title": "Pañuelos -- Complementos Nombres de mujeres famosas",
               "largeImage": "img/portfolio/03-large.jpg",
               "smallImage": "img/portfolio/03-small.jpg",
               "link" : "/panuelos"
             },
             {
-              "title": "Estuches",
+              "title": "Peques (películas)",
               "largeImage": "img/portfolio/04-large.jpg",
               "smallImage": "img/portfolio/04-small.jpg",
               "link" : "/estuches"
             },
             {
-              "title": "Bolsas de aseo",
+              "title": "Cajón de sastre -- Varios ",
               "largeImage": "img/portfolio/05-large.jpg",
               "smallImage": "img/portfolio/05-small.jpg",
               "link" : "/bolsas_aseo"
             },
             {
-              "title": "Portadocumentos para bebés",
+              "title": "Portadocumentos para bebés -- Enviar a bebés",
               "largeImage": "img/portfolio/06-large.jpg",
               "smallImage": "img/portfolio/06-small.jpg",
               "link" : "/portadoc_bebe"
             },
             {
-              "title": "Saquets",
+              "title": "Saquets -- Enviar a bebés",
               "largeImage": "img/portfolio/07-large.jpg",
               "smallImage": "img/portfolio/07-small.jpg",
               "link" : "/squets"
             },
             {
-              "title": "Landyards",
+              "title": "Landyards -- Enviado a varios",
               "largeImage": "img/portfolio/08-large.jpg",
               "smallImage": "img/portfolio/08-small.jpg",
               "link" : "/landyards"
             },
             {
-              "title": "Riñoneras",
+              "title": "Riñoneras -- Enviado a bolsos",
               "largeImage": "img/portfolio/09-large.jpg",
               "smallImage": "img/portfolio/09-small.jpg",
               "link" : "/rinoneras"

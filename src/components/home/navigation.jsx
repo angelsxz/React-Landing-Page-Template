@@ -12,13 +12,13 @@ export const Navigation = (props) => {
             data-target="#bs-example-navbar-collapse-1"
           >
             {" "}
-            <span className="sr-only">Hilo.Doble</span>{" "}
+            <span className="sr-only font-sacramento">Hilo.Doble</span>{" "}
             <span className="icon-bar"></span>{" "}
             <span className="icon-bar"></span>{" "}
             <span className="icon-bar"></span>{" "}
           </button>
           <a className="navbar-brand page-scroll" href="#page-top">
-            Hilo.Doble
+            Hilo Doble
           </a>{" "}
         </div>
 
@@ -27,38 +27,18 @@ export const Navigation = (props) => {
           id="bs-example-navbar-collapse-1"
         >
           <ul className="nav navbar-nav navbar-right">
-            {/* <li>
-              <a href="#features" className="page-scroll">
-                Novedades
-              </a>
-            </li>
-            <li>
-              <a href="#services" className="page-scroll">
-                Diseños
-              </a>
-            </li> */}
             <li>
               <a href="gallery" className="page-scroll">
                 Galería
               </a>
             </li>
             <li>
-              <a href="#about" className="page-scroll">
+              <a href="/home#about" className="page-scroll">
                 Sobre mí
               </a>
             </li>
-            {/* <li>
-              <a href="#testimonials" className="page-scroll">
-                Testimonials
-              </a>
-            </li> */}
-            {/* <li>
-              <a href="#team" className="page-scroll">
-                Team
-              </a>
-            </li> */}
             <li>
-              <a href="#contact" className="page-scroll">
+              <a href="/home#contact" className="page-scroll">
                 Contacto
               </a>
             </li>
